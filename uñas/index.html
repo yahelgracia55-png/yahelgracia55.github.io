@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nails By Jazmin<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nails by Jazmin</title>
+  <meta name="description" content="Nails By Jazmin - Estudio de Uñas: manicura, gel, acrílico y diseños premium. Agenda tu cita online." />
+  <style>
+    :root{
+      --accent: #c86fc6;
+      --dark: #222;
+      --muted: #666;
+      --card-bg: #fff;
+      --glass: rgba(255,255,255,0.8);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#fff 0%, #fffaf8 100%);
+      color:var(--dark);
+      -webkit-font-smoothing:antialiased;
+      line-height:1.5;
+    }
+    header{
+      background: linear-gradient(90deg, rgba(200,111,198,0.12), rgba(200,111,198,0.05));
+      padding:24px 16px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    .logo{
+      width:64px;
+      height:64px;
+      border-radius:12px;
+      background:linear-gradient(135deg,#f9d7f7,#ffd7f0);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      color:var(--dark);
+      box-shadow:0 6px 20px rgba(200,111,198,0.12);
+      font-size:20px;
+    }
+    .brand h1{margin:0;font-size:18px}
+    .brand p{margin:0;font-size:12px;color:var(--muted)}
+    nav a{
+      margin-left:10px;
+      text-decoration:none;
+      color:var(--dark);
+      font-weight:600;
+    }
+    main{max-width:1100px;margin:18px auto;padding:0 16px}
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 360px;
+      gap:20px;
+      align-items:center;
+      margin-bottom:22px;
+    }
+    .hero .intro{
+      background:var(--card-bg);
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 8px 30px rgba(0,0,0,0.04);
+    }
+    .intro h2{margin:0 0 8px;font-size:22px;color:var(--dark)}
+    .intro p{margin:0 0 12px;color:var(--muted)}
+    .contact-card{
+      padding:16px;border-radius:12px;background:linear-gradient(180deg,#fff,#fffaf8);
+      box-shadow:0 8px 30px rgba(0,0,0,0.04);
+      border:1px solid rgba(0,0,0,0.04);
+    }
+    .contact-item{font-size:14px;margin:6px 0;color:var(--muted)}
+    .btn{
+      display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:700;
+      box-shadow:0 8px 20px rgba(200,111,198,0.18);
+      border:none;cursor:pointer;
+    }
+    section{margin-bottom:24px}
+    .services{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;
+    }
+    .service{
+      background:var(--card-bg);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.04);
+    }
+    .service h3{margin:0 0 6px}
+    .price{font-weight:800;color:var(--accent)}
+    .gallery{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;
+    }
+    .card{
+      background:var(--card-bg);border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,0.05);
+      display:flex;flex-direction:column;
+    }
+    .card img{width:100%;height:200px;object-fit:cover;display:block}
+    .card .meta{padding:12px}
+    .card .meta h4{margin:0 0 6px}
+    .card .meta p{margin:0 0 8px;color:var(--muted);font-size:14px}
+    .card .meta .price{font-size:16px}
+    form{background:var(--card-bg);padding:14px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.04)}
+    label{display:block;font-size:13px;margin:8px 0 6px}
+    input[type="text"],input[type="email"],input[type="tel"],input[type="date"],input[type="time"],select,textarea{
+      width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;background:transparent;font-size:14px;
+    }
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .muted{color:var(--muted);font-size:13px}
+    .appointments{
+      margin-top:12px;
+    }
+    .appt{
+      padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.05);margin-bottom:8px;background:linear-gradient(180deg,#fff,#fffaf8);
+      display:flex;justify-content:space-between;align-items:center;
+    }
+    .small{font-size:12px;color:var(--muted)}
+    .danger{background:#fff0f5;border:1px solid rgba(200,111,198,0.12);color:#b4006b;padding:6px 8px;border-radius:8px;cursor:pointer}
+    footer{padding:20px;text-align:center;color:var(--muted);font-size:13px}
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .row{grid-template-columns:1fr}
+
+         .video-section h2 {
+      color: var(--dark);
+    }
+    video {
+      width:30%;
+      max-width:800px;
+      border-radius:13px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    }
+    @media (max-width:800px){
+      .hero{grid-template-columns:1fr}
+    }
+    
+
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand" aria-label="Marca BellaLuz">
+      <div class="logo" aria-hidden="true">BL</div>
+      <div>
+        <h1>Nails By Jazmin Estudio de Uñas</h1>
+        <p>Manicura • Gel • Acrílico • Diseño artístico</p>
+      </div>
+    </div>
+    <nav aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#agenda" class="btn">Agendar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="bienvenida">
+      <div class="intro">
+        <h2 id="bienvenida">Bienvenida a Nails By Jazmin</h2>
+        <p>En Nails By Jazmin ofrecemos técnicas profesionales y diseños personalizados. Ambiente relajado, productos de alta calidad y asesoría para lograr uñas increíbles.</p>
+        <p class="muted"><strong>Dirección:</strong> Av. Tecnologico</p>
+        <p class="muted"><strong>Horario:</strong> Mar - Dom 10:00 - 19:00 (Lunes cerrado)</p>
+        <p class="muted"><strong>Tel:</strong> +52 669 123 4567 • <strong>Email:</strong> reservas@nailsbyjazmin.mx</p>
+        <div style="margin-top:12px">
+          <a href="#agenda" class="btn">Agendar cita</a>
+        </div>
+      </div>
+
+      <aside class="contact-card" aria-Nails By Jazmin="contacto">
+        <h3 id="contacto">Contacto rápido</h3>
+        <div class="contact-item">📍 Av. Tecnologico</div>
+        <div class="contact-item">📞 +52 55 1234 5678</div>
+        <div class="contact-item">📱 <a href="https://wa.me/525512345678" target="_blank" style="color:var(--accent);text-decoration:none;">WhatsApp</a></div>
+        <div class="contact-item">📸 <a href="https://instagram.com/nailsbyjazmin" target="_blank" style="color:var(--accent);text-decoration:none;">Instagram</a></div>
+      </div>
+      </aside>
+    </section>
+
+    </section>
+    <section id="servicios">
+      <h2>Servicios y precios</h2>
+      <div class="services" aria-live="polite">
+        <article class="service" aria-label="Manicura clásica">
+          <h3>Manicura Clásica</h3>
+          <p class="muted">Limpieza, corte, limado y esmalte clásico.</p>
+          <div class="price">$250 MXN</div>
+        </article>
+
+        <article class="service" aria-label="Manicura con gel">
+          <h3>Manicura con Gel</h3>
+          <p class="muted">Esmalte en gel semipermanente, secado UV/LED.</p>
+          <div class="price">$450 MXN</div>
+        </article>
+
+        <article class="service" aria-label="Uñas acrílicas">
+          <h3>Uñas Acrílicas</h3>
+          <p class="muted">Extensión acrílica + diseño básico.</p>
+          <div class="price">$800 MXN</div>
+        </article>
+
+        <article class="service" aria-label="Diseño premium">
+          <h3>Diseño Premium</h3>
+          <p class="muted">Diseños artísticos, incrustaciones y cristales.</p>
+          <div class="price">$120 - $600 MXN (dependiendo del diseño)</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="galeria">
+      <h2>Galería (fotos, descripción y precio)</h2>
+      <div class="gallery" role="list">
+        <!-- Card 1 -->
+        <figure class="card" role="listitem">
+          <img src="https://m.media-amazon.com/images/I/61AAWxsW05L._AC_UF1000,1000_QL80_.jpg" alt="Manicura gel en tono rosa con brillo" />
+          <div class="meta">
+            <h4>Rosa Perlado - Gel</h4>
+            <p class="muted">Manicura en gel con acabado perlado y top coat brillante. Ideal para evento.</p>
+            <div class="price">$480 MXN</div>
+          </div>
+        </figure>
+
+        <!-- Card 2 -->
+        <figure class="card" role="listitem">
+         <img src="data:image/jpeg;base64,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 " alt="Uñas acrílicas con diseño flor" />
+          <div class="meta">
+            <h4>Flores Delicadas - Acrílico</h4>
+            <p class="muted">Uñas acrílicas con diseño pintado a mano y flores en relieve.</p>
+            <div class="price">$1,100 MXN</div>
+          </div>
+        </figure>
+
+        <!-- Card 3 -->
+        <figure class="card" role="listitem">
+          <img src="https://i.pinimg.com/originals/1d/39/47/1d39473b876602a4f5b575fa9d90a4d1.jpg" alt="Manicura francesa moderna" />
+          <div class="meta">
+            <h4>Francesa Moderna</h4>
+            <p class="muted">Clásica francesa con línea delgada en color pastel.</p>
+            <div class="price">$350 MXN</div>
+          </div>
+        </figure>
+
+        <!-- Card 4 -->
+        <figure class="card" role="listitem">
+          <img src="https://m.media-amazon.com/images/I/71O1e6C3w6L._AC_UF894,1000_QL80_.jpg" alt="Uñas decoradas con cristales" />
+          <div class="meta">
+            <h4>Glam Crystal - Diseño Premium</h4>
+            <p class="muted">Cristales y aplicaciones 3D para un look glamuroso.</p>
+            <div class="price">$650 MXN</div>
+          </div>
+        </figure>
+
+        <!-- Card 5 -->
+        <figure class="card" role="listitem">
+          <img src="https://m.media-amazon.com/images/I/61y7Zu7jN8L._AC_UF1000,1000_QL80_.jpg" alt="Uñas matte oscuras" />
+          <div class="meta">
+            <h4>Matte Night</h4>
+            <p class="muted">Tono oscuro con acabado matte y detalles en brillo.</p>
+            <div class="price">$420 MXN</div>
+          </div>
+        </figure>
+
+        <!-- Card 6 -->
+        <figure class="card" role="listitem">
+          <img src="https://www.essie.es/-/media/project/loreal/brand-sites/essie/emea/es/articles/tips_trends/unas-color-nude.jpg?rev=c7aefe0b81f34357a8c2df6af2153fe2&h=600&w=600&la=es-ES&hash=95A5857B1003FFC8E9FED37709E9C31F" alt="Manicura corta y natural con esmalte nude" />
+          <div class="meta">
+            <h4>Natural Nude</h4>
+            <p class="muted">Manicura natural; ideal para lucir manos cuidadas y discretas.</p>
+            <div class="price">$250 MXN</div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="agenda" aria-labelledby="agenda-title">
+      <h2 id="agenda-title">Agenda tu cita</h2>
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:16px;">
+        <form id="bookingForm" aria-label="Formulario para agendar cita">
+          <label for="name">Nombre completo</label>
+          <input id="name" type="text" required placeholder="Tu nombre" />
+
+          <div class="row">
+            <div>
+              <label for="phone">Teléfono / WhatsApp</label>
+              <input id="phone" type="tel" required placeholder="+52 669 ..." />
+            </div>
+            <div>
+              <label for="email">Correo electrónico</label>
+              <input id="email" type="email" placeholder="ejemplo@correo.com" />
+            </div>
+          </div>
+
+          <label for="service">Servicio</label>
+          <select id="service" required>
+            <option value="">-- Selecciona un servicio --</option>
+            <option value="Manicura Clásica">Manicura Clásica — $250</option>
+            <option value="Manicura con Gel">Manicura con Gel — $450</option>
+            <option value="Uñas Acrílicas">Uñas Acrílicas — $800</option>
+            <option value="Diseño Premium">Diseño Premium — variable</option>
+          </select>
+
+          <div class="row" style="margin-top:8px">
+            <div>
+              <label for="date">Fecha</label>
+              <input id="date" type="date" required />
+            </div>
+            <div>
+              <label for="time">Hora</label>
+              <input id="time" type="time" required />
+            </div>
+          </div>
+
+          <label for="notes">Notas / Preferencias</label>
+          <textarea id="notes" rows="3" placeholder="Ej: color preferido, extensión, alergias..."></textarea>
+
+          <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
+            <button type="submit" class="btn">Confirmar cita</button>
+            <div class="muted">Te llegará confirmación en pantalla.</div>
+          </div>
+
+          <div id="formMessage" class="muted" style="margin-top:10px"></div>
+        </form>
+
+        <aside>
+          <div class="contact-card">
+            <h3>Resumen rápido</h3>
+            <p class="small"><strong>Dirección:</strong> Av. Palmas 214, Mazatlán</p>
+            <p class="small"><strong>Horario:</strong> Mar - Dom 10:00 - 19:00</p>
+            <p class="small"><strong>Política:</strong> Confirma 24h antes. Para cancelar, avisa por WhatsApp.</p>
+            <hr style="margin:10px 0;border:none;border-top:1px solid #f0e8f3" />
+            <h4>Próximas citas</h4>
+            <div id="appointments" class="appointments" aria-live="polite">
+              <!-- citas aparecerán aquí -->
+            </div>
+            <button id="clearAll" class="danger" style="margin-top:8px;width:100%;">Eliminar todas (solo demo)</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+<!-- SECCIÓN DE VIDEO -->
+    <section class="video-section" id="video">
+      <h2>Video de presentación</h2>
+      <p class="muted">Conoce más sobre nuestro trabajo y el ambiente en Nails By Jazmin.</p>
+      <video controls poster="https://www.youtube.com/watch?v=Gx_LpNQ3fbg&list=PLx60ReTyjE52H3O2_W4O7UHg1DKhlI5rm">
+        <source src="WIN_20251106_15_27_09_Pro.mp4.mp4" type="video/mp4">
+        
+      </video>
+    </section>
+
+    
+  </main>
+  </main>
+
+  <footer>
+    © <strong>Nails By Jazmin</strong> • Av. Palmas 214, Mazatlán • Tel: +52 669 123 4567
+  </footer>
+
+  <script>
+    // Simple booking storage in localStorage
+    (function(){
+      const form = document.getElementById('bookingForm');
+      const appointmentsEl = document.getElementById('appointments');
+      const formMessage = document.getElementById('formMessage');
+      const clearAllBtn = document.getElementById('clearAll');
+
+      // set min date to today
+      const dateInput = document.getElementById('date');
+      const today = new Date();
+      const tzOffset = today.getTimezoneOffset() * 60000;
+      const localISO = (new Date(Date.now() - tzOffset)).toISOString().split('T')[0];
+      dateInput.min = localISO;
+
+      function loadAppointments(){
+        const raw = localStorage.getItem('Nails By Jazmin_appointments');
+        return raw ? JSON.parse(raw) : [];
+      }
+      function saveAppointments(list){
+        localStorage.setItem('Nails By Jazmin_appointments', JSON.stringify(list));
+      }
+
+      function renderAppointments(){
+        const list = loadAppointments().sort((a,b) => new Date(a.date + 'T' + a.time) - new Date(b.date + 'T' + b.time));
+        appointmentsEl.innerHTML = '';
+        if(list.length === 0){
+          appointmentsEl.innerHTML = '<div class="small">No hay citas agendadas.</div>';
+          return;
+        }
+        list.forEach((a, idx) => {
+          const ap = document.createElement('div');
+          ap.className = 'appt';
+          const left = document.createElement('div');
+          left.innerHTML = `<div style="font-weight:700">${a.name} — <span class="small">${a.service}</span></div>
+                            <div class="small">${a.date} • ${a.time}</div>
+                            <div class="small">${a.phone} ${a.email ? ' • ' + a.email : ''}</div>
+                            <div class="small" style="margin-top:6px">${a.notes || ''}</div>`;
+          const right = document.createElement('div');
+          const btnCancel = document.createElement('button');
+          btnCancel.className = 'danger';
+          btnCancel.textContent = 'Cancelar';
+          btnCancel.title = 'Cancelar esta cita';
+          btnCancel.addEventListener('click', () => {
+            if(!confirm('¿Cancelar esta cita?')) return;
+            const newList = loadAppointments().filter((_,i)=>i!==idx);
+            saveAppointments(newList);
+            renderAppointments();
+          });
+          right.appendChild(btnCancel);
+          ap.appendChild(left);
+          ap.appendChild(right);
+          appointmentsEl.appendChild(ap);
+        });
+      }
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formMessage.textContent = '';
+
+        const name = document.getElementById('name').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const service = document.getElementById('service').value;
+        const date = document.getElementById('date').value;
+        const time = document.getElementById('time').value;
+        const notes = document.getElementById('notes').value.trim();
+
+        // Basic validation
+        if(!name || !phone || !service || !date || !time){
+          formMessage.textContent = 'Por favor completa todos los campos obligatorios.';
+          return;
+        }
+
+        // Validate date/time not in the past
+        const selected = new Date(date + 'T' + time);
+        const now = new Date();
+        if(selected < now){
+          formMessage.textContent = 'La fecha y hora no pueden ser en el pasado.';
+          return;
+        }
+
+        // store
+        const appointments = loadAppointments();
+        appointments.push({ name, phone, email, service, date, time, notes, createdAt: new Date().toISOString() });
+        saveAppointments(appointments);
+
+        // UI feedback
+        formMessage.style.color = 'green';
+        formMessage.textContent = '¡Cita agendada correctamente! Revisa tus próximas citas a la derecha.';
+        form.reset();
+        dateInput.min = localISO; // reset min
+        renderAppointments();
+
+        // brief highlight
+        setTimeout(()=>{ formMessage.textContent=''; formMessage.style.color=''; }, 6000);
+      });
+
+      clearAllBtn.addEventListener('click', () => {
+        if(!confirm('Eliminar todas las citas almacenadas en este navegador?')) return;
+        localStorage.removeItem('Nails By Jazmin_appointments');
+        renderAppointments();
+      });
+
+      // initial render
+      renderAppointments();
+
+      // Accessibility: focus first input on hash #agenda
+      if(location.hash === '#agenda'){
+        document.getElementById('name').focus();
+      }
+
+    })();
+  </script>
+</body>
